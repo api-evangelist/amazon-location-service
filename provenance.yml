@@ -9,32 +9,32 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   arazzo/amazon-location-service-find-or-create-map-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-location-service-find-or-create-tracker-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-location-service-fleet-onboarding-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-location-service-geocode-and-map-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-location-service-geocode-batch-positions-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-location-service-map-inventory-audit-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-location-service-map-lifecycle-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-location-service-provision-map-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   arazzo/amazon-location-service-provision-tracker-workflow.yml:
-    method: derived
-    evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
+    method: generated
+    evidence: declared in the artifact
   authentication/amazon-location-service-authentication.yml:
     method: derived
     evidence: declared in the artifact
@@ -108,158 +108,158 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-location-service-batch-evaluate-geofences-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-batch-evaluate-geofences-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-batch-update-device-position-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-calculate-isolines-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-calculate-route-matrix-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-calculate-route-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-calculate-routes-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-calculate-routes-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-create-geofence-collection-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-create-geofence-collection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-create-key-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-create-key-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-create-place-index-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-create-route-calculator-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-create-route-calculator-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-create-tracker-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-create-tracker-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-describe-geofence-collection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-describe-key-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-describe-place-index-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-describe-route-calculator-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-describe-tracker-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-geo-places-get-place-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-geo-places-get-place-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-geocode-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-geofence-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-location-service-get-device-position-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-get-job-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-get-place-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-get-static-map-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-get-style-descriptor-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-list-geofence-collections-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-list-tags-for-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-list-tags-for-resource-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-list-trackers-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-map-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-location-service-start-job-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-tag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-tag-resource-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-tracker-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-location-service-untag-resource-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-untag-resource-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-update-geofence-collection-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-update-geofence-collection-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-update-key-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-update-place-index-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-update-route-calculator-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-update-tracker-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-update-tracker-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-verify-device-position-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/amazon-location-service-verify-device-position-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-structure/amazon-location-service-map-structure.json:
     method: unknown
     evidence: no authorship recorded
@@ -270,6 +270,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -336,6 +339,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-location-service-lifecycle.yml:
